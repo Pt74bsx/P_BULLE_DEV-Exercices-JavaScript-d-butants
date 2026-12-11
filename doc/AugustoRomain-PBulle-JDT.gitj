@@ -226,6 +226,16 @@
       "description": "J'ai fais le seul exercice qu'il me manquais dans l'axe async. L'exercice était assez complexe, il ma permit d'apprendre les await ",
       "duration": 40,
       "status": "Done"
+    },
+    {
+      "id": "dc55231f-cf11-4ffb-8322-eaef85743b0e",
+      "type": "commitless",
+      "author": "pt74bsx",
+      "date": "2026-12-11T12:15:00.000Z",
+      "name": "feat(code): Réalisation de l'exercice chroniques dans l'axe donnees",
+      "description": "Exercice qui m'a beaucoup pausé problème à cause de la jsdoc et qui m'a permis d'apprendre a utiliser les classes et surtout find()",
+      "duration": 45,
+      "status": "Done"
     }
   ]
 }
