@@ -216,6 +216,16 @@
       "description": "Au fur et à mesure, j'ai réalisé mon journal de travail",
       "duration": 10,
       "status": "Done"
+    },
+    {
+      "id": "f8396ed6-17c3-40a7-a119-2a4c2568bdc2",
+      "type": "commitless",
+      "author": "pt74bsx",
+      "date": "2026-12-11T11:20:00.000Z",
+      "name": "feat(code): Réalisation de l'exercice faille dans l'axe async",
+      "description": "J'ai fais le seul exercice qu'il me manquais dans l'axe async. L'exercice était assez complexe, il ma permit d'apprendre les await ",
+      "duration": 40,
+      "status": "Done"
     }
   ]
 }
