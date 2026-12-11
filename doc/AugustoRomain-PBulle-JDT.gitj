@@ -231,10 +231,20 @@
       "id": "dc55231f-cf11-4ffb-8322-eaef85743b0e",
       "type": "commitless",
       "author": "pt74bsx",
-      "date": "2026-12-11T12:15:00.000Z",
+      "date": "2026-12-11T13:00:00.000Z",
       "name": "feat(code): Réalisation de l'exercice chroniques dans l'axe donnees",
       "description": "Exercice qui m'a beaucoup pausé problème à cause de la jsdoc et qui m'a permis d'apprendre a utiliser les classes et surtout find()",
       "duration": 45,
+      "status": "Done"
+    },
+    {
+      "id": "f60c2386-fddb-4b38-b4f5-b86309c36078",
+      "type": "commitless",
+      "author": "pt74bsx",
+      "date": "2026-12-11T14:00:00.000Z",
+      "name": "feat(code): Réalisation de l'exercice inventaire dans l'axe donnees",
+      "description": "Exercice simple qui m'a fais découvrir plain de fonction utils",
+      "duration": 25,
       "status": "Done"
     }
   ]
