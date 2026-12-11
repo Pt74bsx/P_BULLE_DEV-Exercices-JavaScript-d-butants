@@ -246,6 +246,26 @@
       "description": "Exercice simple qui m'a fais découvrir plain de fonction utils",
       "duration": 25,
       "status": "Done"
+    },
+    {
+      "id": "12cb7796-6139-40b3-b8b9-4309d2ff5fdc",
+      "type": "commitless",
+      "author": "pt74bsx",
+      "date": "2026-12-11T14:25:00.000Z",
+      "name": "feat(code): Réalisation de l'exercice artefacts.js dans l'axe donnees",
+      "description": "Exercice assez simple qui ma fait découvrir les fonctions avec les JSON.",
+      "duration": 30,
+      "status": "Done"
+    },
+    {
+      "id": "f88965bb-c89a-4876-bc9e-d2798eb08f48",
+      "type": "commitless",
+      "author": "pt74bsx",
+      "date": "2026-12-11T15:25:00.000Z",
+      "name": "doc(jdt): Réalisation du journal de travail",
+      "description": "J'ai réalisé mon journal de travail au fur et a mesure des exercices",
+      "duration": 10,
+      "status": "Done"
     }
   ]
 }
