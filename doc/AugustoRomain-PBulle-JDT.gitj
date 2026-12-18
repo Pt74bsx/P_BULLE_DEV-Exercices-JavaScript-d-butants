@@ -336,6 +336,16 @@
       "description": "Super facile",
       "duration": 5,
       "status": "Done"
+    },
+    {
+      "id": "96857b66-ada8-4d8d-aef5-8ad0e8448a5e",
+      "type": "commitless",
+      "author": "pt74bsx",
+      "date": "2026-12-18T14:20:00.000Z",
+      "name": "doc(jdt): Réalisation du journal de travail",
+      "description": "Réalisation du journal de travail tout au long de la séquence",
+      "duration": 10,
+      "status": "Done"
     }
   ]
 }
