@@ -306,6 +306,16 @@
       "description": "Exercice facile pas de difficultées",
       "duration": 15,
       "status": "Done"
+    },
+    {
+      "id": "cb5ae4a2-c5f1-4ef5-9db8-e01c8c984e67",
+      "type": "commitless",
+      "author": "pt74bsx",
+      "date": "2026-12-18T13:20:00.000Z",
+      "name": "feat(code): Réalisation de l'exercice visiteurs dans l axe controle",
+      "description": "Exercice facile",
+      "duration": 25,
+      "status": "Done"
     }
   ]
 }
