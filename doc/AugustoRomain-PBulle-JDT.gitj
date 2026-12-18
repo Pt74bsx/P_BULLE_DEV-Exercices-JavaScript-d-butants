@@ -286,6 +286,16 @@
       "description": "Ajout au repos d'exercice supplémentaire",
       "duration": 5,
       "status": "Done"
+    },
+    {
+      "id": "b1f50fa2-07c8-4989-96f7-b472eaa47951",
+      "type": "commitless",
+      "author": "pt74bsx",
+      "date": "2026-12-18T12:35:00.000Z",
+      "name": "feat(code): Réalisation de l'exercice couloir dans l'axe controle",
+      "description": "Exercice compliqué qui m'a bien fais galérer surtout un problème à cause de la jsdoc. Dans cet exercice j'ai appris à gérer les erreurs et aussi à utiliser les boucles foreach ",
+      "duration": 70,
+      "status": "Done"
     }
   ]
 }
