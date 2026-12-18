@@ -266,6 +266,26 @@
       "description": "J'ai réalisé mon journal de travail au fur et a mesure des exercices",
       "duration": 10,
       "status": "Done"
+    },
+    {
+      "id": "d794dcc2-a763-40c5-908a-56e564f63e58",
+      "type": "commitless",
+      "author": "pt74bsx",
+      "date": "2026-12-18T11:20:00.000Z",
+      "name": "meet(projet): Discution sur l'évaluation du projet",
+      "description": "Nous avons discuter en classe sur le déroulement de la fin de projet",
+      "duration": 10,
+      "status": "Done"
+    },
+    {
+      "id": "c05396ff-a6c7-474d-ac11-2240396a1f88",
+      "type": "commitless",
+      "author": "pt74bsx",
+      "date": "2026-12-18T11:30:00.000Z",
+      "name": "chor(exercice): Ajout d'exercie",
+      "description": "Ajout au repos d'exercice supplémentaire",
+      "duration": 5,
+      "status": "Done"
     }
   ]
 }

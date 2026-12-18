@@ -82,7 +82,7 @@ export function turnsBeforeEmpty(energy, consumption) {
  *
  * @param {number} limit Limite
  *
- * @returns {number} Premier numéro de ronde pour lequel le total devient strictement supérieur à limit
+ * @returns {*} Premier numéro de ronde pour lequel le total devient strictement supérieur à limit
  */
 export function firstRoundAbove(limit) {
   let round = 1;
