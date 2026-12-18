@@ -6,9 +6,7 @@
 /**
  * Transforme une ligne du registre en fiche d'artefact.
  */
-export function parseEntry(line) {
-  // TODO
-}
+export function parseEntry(line) {}
 
 /**
  * Construit le registre à partir d'un texte de plusieurs lignes.
